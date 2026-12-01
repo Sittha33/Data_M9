@@ -1,0 +1,16 @@
+table,field,type,description
+m9_macro_history,quarter,str,"Calendar quarter, e.g. 2019Q3"
+m9_macro_history,gdp_growth_yoy,float,"Real GDP growth, chain volume, % y/y (NESDC)"
+m9_macro_history,relief_period,int,"1 in 2020Q2-2022Q1, the relief years left out of the fit"
+m9_macro_history,source_gdp,str,"NESDC, QGDP Table 4.1, via data.go.th, used under the DGA Open Government License v1.0"
+m9_scenarios,scenario,str,"upside, base, downside"
+m9_scenarios,quarter,str,"Calendar quarter of the path, the 20 quarters after the 2026-09 data cut"
+m9_scenarios,quarter_after_cut,int,"1 for the first quarter after the data cut, up to 20"
+m9_scenarios,gdp_growth_yoy,float,"The path's GDP growth, % y/y. Base: BOT's forecast; others: course assumptions"
+m9_scenarios,gap_vs_reference,float,"Points of growth against 2.4%, the conditions already in the behaviour PD"
+m9_scenarios,hazard_multiplier_from,str,The quarter the multiplier applies to: this quarter plus the fitted lag (3 quarters)
+m9_scenarios,hazard_multiplier,float,exp(beta x gap); applies 3 quarters later (the fitted lag)
+m9_scenarios,label,str,"BOT forecast (base), or course assumption (upside and downside)"
+m9_stages,account_id,str,"The account, as in Data_M8's m8_book.csv"
+m9_stages,product,str,"PL, HP or CC"
+m9_stages,stage,int,"Module 8's course-default stage at the cut, month alone (the CS9 fallback)"
